@@ -9,4 +9,20 @@ document.addEventListener("DOMContentLoaded", () => {
       target.classList.toggle("is-active");
     });
   });
+
+  const guilds = {};
+
+  guilds.forever = new DataTable("#guilds-forever", {
+    layout: {
+        topStart: null,
+        topEnd: null,
+        bottomStart: null,
+        bottomEnd: null,
+    },
+    order: [
+      [1, "desc"],
+      [2, "asc"],
+      [3, "asc"],
+    ],
+  });
 });
