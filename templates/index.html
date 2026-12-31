@@ -23,36 +23,38 @@
 
     <p>Each guild in this list is part of the main vegan WoW community. To join one, join our <a href="https://discord.gg/TqC9yBPx3c">Discord community</a> and request an invitation to the guild in the relevant channel.</p>
 
-    <table class="table is-striped is-hoverable is-fullwidth">
-      <thead>
-        <tr>
-          <th>Guild</th>
-          <th>Region</th>
-          <th>Ruleset</th>
-          <th>Faction</th>
-          <th>Raiding?</th>
-          <th>Discord channel</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for guild in guilds.forever %}
+    <div class="table-container">
+      <table class="table is-striped is-hoverable is-fullwidth">
+        <thead>
           <tr>
-            <td>
-              {% if guild.website %}
-                <a href="{{ guild.website }}">{{ guild.name }}</a>
-              {% else %}
-                {{ guild.name }}
-              {% endif %}
-            </td>
-            <td>{{ guild.region }}</td>
-            <td>{{ guild.ruleset }}</td>
-            <td>{{ guild.faction }}</td>
-            <td>{% if guild.is_raiding %}Yes{% else %}No{% endif %}</td>
-            <td>{{ guild.discord_channel }}</td>
+            <th>Guild</th>
+            <th>Region</th>
+            <th>Ruleset</th>
+            <th>Faction</th>
+            <th>Raiding?</th>
+            <th>Discord channel</th>
           </tr>
-        {% endfor %}
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          {% for guild in guilds.forever %}
+            <tr>
+              <td>
+                {% if guild.website %}
+                  <a href="{{ guild.website }}">{{ guild.name }}</a>
+                {% else %}
+                  {{ guild.name }}
+                {% endif %}
+              </td>
+              <td>{{ guild.region }}</td>
+              <td>{{ guild.ruleset }}</td>
+              <td>{{ guild.faction }}</td>
+              <td>{% if guild.is_raiding %}Yes{% else %}No{% endif %}</td>
+              <td>{{ guild.discord_channel }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
   </div>
 </div>
 <div class="section container" id="veganism">
