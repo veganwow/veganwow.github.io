@@ -1,0 +1,65 @@
+[[forever]]
+name = "Vystopia"
+website = "https://guildsforever.com/guilds/vystopia"
+region = "US East"
+ruleset = "Normal"
+faction = "Alliance"
+is_raiding = true
+discord_channel = "#us-forever-alliance-pve"
+
+[[forever]]
+name = "Extra Firm Tofu"
+website = "https://guildsforever.com/guilds/extra-firm-tofu"
+region = "US West"
+ruleset = "Normal"
+faction = "Horde"
+is_raiding = false
+discord_channel = "#us-forever-horde-pve"
+
+[[forever]]
+name = "vegan btw"
+region = "US"
+ruleset = "Roleplay PvP"
+faction = "Horde"
+is_raiding = false
+discord_channel = "#us-forever-horde-rppvp"
+
+[[forever]]
+name = "Cult of Seitan"
+region = "EU"
+ruleset = "Normal"
+faction = "Alliance"
+is_raiding = true
+discord_channel = "#eu-forever-alliance-pve"
+
+[[forever]]
+name = "Plant People"
+region = "EU"
+ruleset = "Normal"
+faction = "Horde"
+is_raiding = true
+discord_channel = "#eu-forever-horde-pve"
+
+[[forever]]
+name = "Vystopia"
+region = "EU"
+ruleset = "PvP"
+faction = "Alliance"
+is_raiding = true
+discord_channel = "#eu-forever-alliance-pvp"
+
+[[forever]]
+name = "Earthlings"
+region = "EU"
+ruleset = "PvP"
+faction = "Horde"
+is_raiding = false
+discord_channel = "#eu-forever-horde-pvp"
+
+[[forever]]
+name = "The Oathbound"
+region = "EU"
+ruleset = "Roleplay PvP"
+faction = "Alliance"
+is_raiding = false
+discord_channel = "#eu-forever-alliance-rppvp"

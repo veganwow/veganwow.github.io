@@ -1,0 +1,34 @@
+{% set guilds = load_data(path="content/guilds.toml") %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="stylesheet" href="/css/bulma.min.css" />
+    <link rel="stylesheet" href="/css/site.css" />
+
+    <title>
+      {% if page and page.title %}
+        {{ page.title }} | Vegan World of Warcraft
+      {% elif section and section.title %}
+        {{ section.title }} | Vegan World of Warcraft
+      {% else %}
+        {{ config.title }}
+      {% endif %}
+    </title>
+  </head>
+  <body>
+    {% block content %}{% endblock content %}
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Vegan World of Warcraft. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="/js/site.js" type="application/javascript"></script>
+  </body>
+</html>
