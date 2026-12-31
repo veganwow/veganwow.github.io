@@ -23,6 +23,34 @@
     </title>
   </head>
   <body>
+    <nav class="navbar is-success" role="navigation" aria-label="main navigation">
+      <div class="navbar-brand">
+        <b class="navbar-item is-uppercase">Vegan WoW</b>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNav">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="mainNav" class="navbar-menu">
+        <div class="navbar-start">
+          <a class="navbar-item" href="#welcome">Welcome</a>
+          <a class="navbar-item" href="#guilds">Guilds</a>
+          <a class="navbar-item" href="#veganism">Veganism</a>
+          <a class="navbar-item" href="#wow">World of Warcraft</a>
+          <a class="navbar-item" href="#why">Why Vegan WoW?</a>
+          <a class="navbar-item" href="#rules">Rules</a>
+        </div>
+        <div class="navbar-end">
+          <div class="navbar-item">
+            <div class="buttons">
+              <a href="https://discord.gg/TqC9yBPx3c" class="button is-link is-medium"><strong>Join us!</strong></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
     {% block content %}{% endblock content %}
     <footer class="footer">
       <div class="container">
