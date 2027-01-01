@@ -1,7 +1,7 @@
 [[forever]]
 name = "Vystopia"
 website = "https://guildsforever.com/guilds/vystopia"
-region = "US East"
+region = "US"
 ruleset = "Normal"
 faction = "Alliance"
 is_raiding = true
@@ -10,7 +10,7 @@ discord_channel = "#us-forever-alliance-pve"
 [[forever]]
 name = "Extra Firm Tofu"
 website = "https://guildsforever.com/guilds/extra-firm-tofu"
-region = "US West"
+region = "US"
 ruleset = "Normal"
 faction = "Horde"
 is_raiding = false
